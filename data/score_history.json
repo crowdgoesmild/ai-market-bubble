@@ -724,5 +724,12 @@
     "market_as_of": "2026-12-01",
     "score": 35.2,
     "status": "Elevated"
+  },
+  {
+    "run_at": "2026-12-03T21:04:57+00:00",
+    "date": "2026-12-03",
+    "market_as_of": "2026-12-02",
+    "score": 35.2,
+    "status": "Elevated"
   }
 ]
