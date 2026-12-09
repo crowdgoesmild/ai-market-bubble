@@ -752,5 +752,12 @@
     "market_as_of": "2026-12-07",
     "score": 43.1,
     "status": "Strained"
+  },
+  {
+    "run_at": "2026-12-09T05:59:24+00:00",
+    "date": "2026-12-09",
+    "market_as_of": "2026-12-08",
+    "score": 44.8,
+    "status": "Strained"
   }
 ]
